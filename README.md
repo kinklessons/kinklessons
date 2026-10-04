@@ -11,7 +11,7 @@ KinkLessons is a collection of open tools designed to help people better underst
 ### 📘 Main Information Site  
 A general introduction to kink-related concepts, communication, and foundational learning.
 
-https://kinklessons.github.io/  
+https://kinklessons.com/  
 Repo: https://github.com/kinklessons/kinklessons.github.io
 
 ---
@@ -19,7 +19,7 @@ Repo: https://github.com/kinklessons/kinklessons.github.io
 ### 📖 Kink Glossary  
 A structured glossary of terms, definitions, and reference material.
 
-https://kinklessons.github.io/kink-glossary/  
+https://kinklessons.com/kink-glossary/  
 Repo: https://github.com/kinklessons/kink-glossary
 
 ---
@@ -27,7 +27,7 @@ Repo: https://github.com/kinklessons/kink-glossary
 ### 🧠 Kink Questionnaire  
 A structured questionnaire designed to help individuals and partners explore preferences and compatibility.
 
-https://kinklessons.github.io/kink-questionnaire/  
+https://kinklessons.com/kink-questionnaire/  
 Repo: https://github.com/kinklessons/kink-questionnaire
 
 ---
@@ -35,8 +35,16 @@ Repo: https://github.com/kinklessons/kink-questionnaire
 ### 🔄 Compare Questionnaire Tool  
 A comparison system that evaluates overlap and compatibility between two questionnaire profiles.
 
-https://kinklessons.github.io/compare-questionnaire/  
+https://kinklessons.com/compare-questionnaire/  
 Repo: https://github.com/kinklessons/compare-questionnaire
+
+---
+
+### 📅 Conference Schedule
+This tool helps build custom agendas for conference attendees with the ability to download an ics file to add to your calendar.
+
+https://kinklessons.com/conference-schedule/  
+Repo: https://github.com/kinklessons/conference-schedule
 
 ---
 
