@@ -48,6 +48,16 @@ Repo: https://github.com/kinklessons/conference-schedule
 
 ---
 
+### 🤝 Kink Negotiations Tool
+Create a personalized negotiation worksheet to discuss interests, boundaries, hard and soft limits, safe words, aftercare, and preferences. Use the interactive body map to identify no-touch areas and save your negotiations for future reference.
+            
+
+https://kinklessons.com/negotiations/  
+Repo: https://github.com/kinklessons/negotiations
+
+---
+
+
 ## 🧱 Design Principles
 
 - **Privacy-first** — no backend storage or tracking
